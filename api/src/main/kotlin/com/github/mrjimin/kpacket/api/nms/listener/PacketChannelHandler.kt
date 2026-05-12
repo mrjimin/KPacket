@@ -1,7 +1,7 @@
 package com.github.mrjimin.kpacket.api.nms.listener
 
-import com.github.mrjimin.kpacket.api.event.PacketEventBus
 import com.github.mrjimin.kpacket.api.event.PacketEvent
+import com.github.mrjimin.kpacket.api.event.PacketEventBus
 import io.netty.channel.ChannelDuplexHandler
 import io.netty.channel.ChannelHandlerContext
 import io.netty.channel.ChannelPromise
